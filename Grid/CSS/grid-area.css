@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#conteudo_principal{
+    background-color: bisque;
+    height: 100vh;
+
+    display: grid;
+    grid-template-areas:
+    'cabecalho cabecalho cabecalho'
+    'conteudo conteudo conteudo'
+    'conteudo conteudo conteudo'
+    'conteudo conteudo conteudo'
+    'conteudo conteudo conteudo'
+    'conteudo conteudo conteudo'
+    'conteudo conteudo conteudo'
+    'conteudo conteudo conteudo'
+    'rodape rodape rodape'
+    
+    ;
+}
+
+#cabecalho{
+    background-color: rgb(206, 39, 39);
+    padding: 10px;
+    grid-area: cabecalho;
+
+    display: grid;
+    grid-template-areas: 'logo menu_principal menu_principal menu_principal';
+
+    gap: 0 100px;
+}
+
+#logo{
+ background-color: aliceblue;
+ grid-area: logo;
+}
+
+#menu_principal{
+    background-color: rgb(6, 130, 238);
+
+    grid-area: menu_principal;
+}
+
+
+#conteudo{
+    background-color: rgb(201, 43, 43);
+
+    grid-area: conteudo;
+    display: grid;
+    grid-template-areas:'lateral especifico especifico';
+
+    
+}
+
+#lateral{
+    background-color: darkgray;
+    
+    grid-area: lateral;
+}
+
+#conteudo_especifico{
+    background-color:darkseagreen;
+
+    grid-area: especifico;
+}
+
+#rodape{
+    background-color: rgb(160, 95, 120);
+    
+    grid-area: rodape;
+}

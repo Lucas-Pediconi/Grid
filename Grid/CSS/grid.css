@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section{
+    background-color: bisque;
+    height: 100vh;
+    
+
+    /*Estrutura de layout pelo Grid*/
+
+    display: grid;
+                    /*1°coluna/2°coluna*/
+    grid-template-columns: 1fr 1fr;
+                    /*Tamanho 1°linha/2°linha*/
+    grid-template-rows: 1fr 4fr;
+}
+
+div{
+    background-color: darkgray;
+    height: 200px;
+    border: 2px solid;
+    color: white;
+}
